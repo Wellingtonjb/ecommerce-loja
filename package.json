@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-loja",
+  "version": "1.0.0",
+  "description": "Mini-site de e-commerce com carrinho de compras",
+  "main": "public/app.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --directory public",
+    "build": "echo 'No build needed for static site'"
+  },
+  "keywords": ["ecommerce", "loja", "carrinho"],
+  "author": "Play Laser",
+  "license": "MIT"
+}
+
